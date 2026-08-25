@@ -1,0 +1,12 @@
+{
+  "name": "chess-human-move",
+  "version": "1.0.0",
+  "description": "Predicts the move a human will actually play, not the engine-best one.",
+  "type": "module",
+  "main": "predict.js",
+  "license": "MIT",
+  "dependencies": {
+    "onnxruntime-node": "^1.27.0",
+    "chess.js": "^1.4.0"
+  }
+}
