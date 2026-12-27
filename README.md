@@ -79,7 +79,8 @@ crash — it silently produces a model that scores well in training and badly in
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). Copyright (c) 2026 **Viktor Brunclík**.
+MIT — see [LICENSE](LICENSE). Copyright (c) 2026 **Bruncsoft**.\
+Created by **Viktor Brunclík**.
 
 Training data from the [Lichess open database](https://database.lichess.org), which is in the
 public domain (CC0).
